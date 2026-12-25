@@ -17,7 +17,7 @@
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://sanatbaygan.com/" />
+    <meta property="og:url" content="https://etsobaygan.ir/contact.html" />
     <meta
       property="og:title"
       content="صنعت بایگان آریا | تولیدکننده محصولات آشپزخانه و تجهیزات بایگانی"
@@ -86,7 +86,7 @@
         >
           <i class="bi bi-telephone-fill fs-6"></i>
         </a>
-        <a href="#" class="lang-switcher">العربية</a>
+        <a href="ar/contact.html" lang="ar" class="lang-switcher">العربية</a>
       </div>
 
       <!-- بخش منوها -->
@@ -203,7 +203,7 @@
         </ul>
         
         <div class="d-flex align-items-center gap-3">
-          <a href="#" class="lang-switcher d-none d-lg-block">العربية</a>
+          <a href="ar/contact.html" lang="ar" class="lang-switcher d-none d-lg-block">العربية</a>
           <!-- دکمه تماس نسخه دسکتاپ -->
           <a
             href="tel:09123060030"
@@ -375,15 +375,19 @@
                 <h2 class="h5 fw-bold mb-4 text-dark">
                   ارسال پیام به واحد فروش و پشتیبانی
                 </h2>
-                <form>
+                <!-- اطلاعات فرم به send.php در پوشه اصلی سایت فرستاده می‌شود -->
+                <form action="send.php" method="post">
+                  <input type="hidden" name="lang" value="fa" />
+                  <!-- تله ربات: کاربر آن را نمی‌بیند؛ اگر پر شود پیام از ربات است -->
+                  <input type="text" name="website" style="display: none" tabindex="-1" autocomplete="off" />
                   <div class="row g-3">
                     <div class="col-12 col-md-6">
                       <label class="form-label small text-muted fw-bold"
-                        >شماره تماس *</label
+                        >رقم الهاتف *</label
                       >
                       <!-- حذف bg-light و اضافه شدن custom-focus -->
                       <input
-                        type="tel"
+                        type="tel" name="phone"
                         class="form-control text-start shadow-none custom-focus"
                         dir="ltr"
                         required
@@ -396,7 +400,7 @@
                       >
                       <!-- حذف bg-light و اضافه شدن custom-focus -->
                       <input
-                        type="text"
+                        type="text" name="fullname"
                         class="form-control shadow-none custom-focus"
                         required
                       />
@@ -407,7 +411,7 @@
                         >موضوع پیام *</label
                       >
                       <!-- حذف bg-light و اضافه شدن custom-focus -->
-                      <select
+                      <select name="subject"
                         class="form-select shadow-none custom-focus"
                         required
                       >
@@ -424,7 +428,7 @@
                       >
                       <!-- حذف bg-light و اضافه شدن custom-focus -->
                       <!-- تغییر rows="4" به rows="2" برای کاهش ارتفاع -->
-                      <textarea
+                      <textarea name="message"
                         class="form-control shadow-none custom-focus"
                         rows="2"
                         placeholder="پیام خود را بنویسید..."

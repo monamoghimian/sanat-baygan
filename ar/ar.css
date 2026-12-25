@@ -1,0 +1,10 @@
+/* تنظیمات مخصوص نسخه عربی؛ style.css اصلی تغییر نمی‌کند */
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700;900&display=swap");
+
+body {
+  font-family: "Cairo", sans-serif; /* فونت مناسب متن عربی */
+  line-height: 1.8;                 /* جا برای اعراب و نقطه‌ها */
+}
+
+/* عنوان‌های عربی کمی فضای عمودی بیشتری می‌خواهند */
+h1, h2, h3, h4, h5, h6 { line-height: 1.6; }

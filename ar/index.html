@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      صنعت بايكان آريا | منتج أدوات المطبخ ومعدات الأرشفة
+    </title>
+    <meta
+      name="description"
+      content="شركة صنعت بايكان آريا، منتج رائد لمعدات الأرشفة الحديثة وأنظمة الرفوف المكتبية وأدوات المطبخ الفاخرة بأعلى معايير الجودة."
+    />
+    <meta
+      name="keywords"
+      content="صنعت بايكان آريا, معدات الأرشفة, أدوات المطبخ, رفوف متحركة, خزائن مكتبية, إكسسوارات المطبخ"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://etsobaygan.ir/ar/" />
+    <meta
+      property="og:title"
+      content="صنعت بايكان آريا | منتج أدوات المطبخ ومعدات الأرشفة"
+    />
+    <meta
+      property="og:description"
+      content="منتج رائد لمعدات الأرشفة الحديثة وأدوات المطبخ الفاخرة بأعلى جودة."
+    />
+    <meta property="og:image" content="../assets/images/og-image.webp" />
+
+    <!-- Bootstrap 5 RTL CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../style.css" />
+    <!-- تنظیمات مخصوص عربی؛ باید بعد از style.css باشد تا اولویت بگیرد -->
+    <link rel="stylesheet" href="ar.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+          <!-- گروه سمت راست: دکمه همبرگری و لوگو -->
+          <div class="d-flex align-items-center">
+            <!-- دکمه همبرگری منوی موبایل -->
+            <button
+              class="navbar-toggler border-0 p-0 me-1"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-expanded="false"
+              aria-label="فتح القائمة أو إغلاقها"
+              style="box-shadow: none"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- لوگو -->
+            <a
+              class="navbar-brand d-flex align-items-center m-0"
+              href="index.html"
+            >
+              <img
+                src="../images/logohigh.png"
+                alt="شعار صنعت بايكان آريا"
+                class="d-inline-block align-text-top"
+              />
+            </a>
+          </div>
+
+          <!-- گروه سمت چپ: باکس دکمه‌های مخصوص موبایل (تماس مستقیم + تغییر زبان) -->
+          <div class="d-flex align-items-center d-lg-none">
+            <!-- دکمه تماس تلفنی -->
+            <a
+              href="tel:+989123060030"
+              class="btn btn-category btn-sm rounded-circle d-flex align-items-center justify-content-center mx-2 shadow-sm text-white"
+              style="width: 38px; height: 38px"
+            >
+              <i class="bi bi-telephone-fill fs-6"></i>
+            </a>
+            <a href="../index.html" lang="fa" class="lang-switcher">فارسی</a>
+          </div>
+
+          <!-- بخش منوها (منوی کشویی در موبایل و نوار باز در دسکتاپ) -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+              </li>
+              <!-- ۱. منوی محصولات مخصوص موبایل و تبلت (بدون زیرمنو، کلیک مستقیم به صفحه) -->
+              <!-- منوی محصولات مخصوص موبایل و تبلت (با زیرمنوی تاشو) -->
+              <li class="nav-item d-lg-none">
+                <div class="d-flex align-items-center justify-content-between">
+                  <a
+                    class="nav-link flex-grow-1 mb-0"
+                    href="kitchen-products.html"
+                  >
+                    أدوات المطبخ
+                  </a>
+                  <!-- 
+      این یک <button> است نه <a>، به همین دلیل اسکریپت پایین صفحه 
+      (که فقط دنبال <a> داخل navbar-nav می‌گرده) باعث بسته شدن 
+      زودهنگام منوی اصلی روی این دکمه نمی‌شود.
+    -->
+                  <button
+                    class="btn submenu-toggle-btn border-0 p-2 me-2"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#kitchenSubmenuMobile"
+                    aria-expanded="false"
+                    aria-controls="kitchenSubmenuMobile"
+                    aria-label="عرض قائمة أدوات المطبخ"
+                  >
+                    <i class="bi bi-chevron-down submenu-icon"></i>
+                  </button>
+                </div>
+                <!-- زیرمنوی تاشو (کالپس داخلیِ مستقل از منوی اصلی) -->
+                <ul
+                  class="collapse list-unstyled ps-4 submenu-mobile"
+                  id="kitchenSubmenuMobile"
+                >
+                  <li>
+                    <a
+                      class="nav-link py-2"
+                      href="pot-all.html"
+                      >طقم القدور</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link py-2"
+                      href="metal-all.html"
+                      >طقم بأغطية معدنية</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="nav-link py-2"
+                      href="wood-all.html"
+                      >طقم بأغطية خشبية</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <!-- منوی محصولات مخصوص دسکتاپ (بدون تداخل و دراپ‌داون اجباری) -->
+              <li class="nav-item dropdown d-none d-lg-block">
+                <a
+                  class="nav-link"
+                  href="kitchen-products.html"
+                  id="kitchenDropdown"
+                >
+                  أدوات المطبخ
+                  <i class="bi bi-chevron-down" style="font-size: 0.75rem"></i>
+                </a>
+                <ul
+                  class="dropdown-menu border-0 shadow-sm py-2"
+                  aria-labelledby="kitchenDropdown"
+                  style="background-color: var(--cream-bg, #fdfbf7)"
+                >
+                  <li>
+                    <a
+                      class="dropdown-item py-2"
+                      href="pot-all.html"
+                      style="
+                        text-align: right;
+                        padding-right: 15px;
+                        padding-left: 15px;
+                      "
+                      >طقم القدور</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item py-2"
+                      href="metal-all.html"
+                      style="
+                        text-align: right;
+                        padding-right: 15px;
+                        padding-left: 15px;
+                      "
+                      >طقم بأغطية معدنية</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      class="dropdown-item py-2"
+                      href="wood-all.html"
+                      style="
+                        text-align: right;
+                        padding-right: 15px;
+                        padding-left: 15px;
+                      "
+                      >طقم بأغطية خشبية</a
+                    >
+                  </li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="archive-products.html"
+                  >معدات الأرشفة</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">من نحن</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">اتصل بنا</a>
+              </li>
+            </ul>
+            <div class="d-flex align-items-center gap-3">
+              <a href="../index.html" lang="fa" class="lang-switcher d-none d-lg-block">فارسی</a>
+              <!-- دکمه تماس نسخه دسکتاپ -->
+              <a
+                href="tel:+989123060030"
+                class="btn-contact-header d-none d-sm-inline-block"
+              >
+                اطلب استشارة<i class="bi bi-telephone-fill ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Slider Section -->
+      <section class="hero-slider">
+        <!-- نسخه موبایل (فقط در موبایل نمایش داده می‌شود) -->
+        <!-- نسخه موبایل (اسلایدر با چیدمان عمودی) -->
+        <div class="d-block d-md-none">
+          <div
+            id="heroCarouselMobile"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <!-- نشانگرهای پایین اسلایدر -->
+            <div class="carousel-indicators mb-0" style="bottom: -15px">
+              <button
+                type="button"
+                data-bs-target="#heroCarouselMobile"
+                data-bs-slide-to="0"
+                class="active bg-dark"
+                aria-current="true"
+                aria-label="الشريحة 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#heroCarouselMobile"
+                data-bs-slide-to="1"
+                class="bg-dark"
+                aria-label="الشريحة 2"
+              ></button>
+            </div>
+
+            <div class="carousel-inner">
+              <!-- اسلاید اول (محصولات آشپزخانه) -->
+              <div class="carousel-item active">
+                <div
+                  style="
+                    background: url('../images/hero-kitchen-mobile2.webp')
+                      center/cover no-repeat;
+                    height: 45vh;
+                    border-bottom-left-radius: 24px;
+                    border-bottom-right-radius: 24px;
+                  "
+                  class="shadow-sm w-100"
+                ></div>
+
+                <!-- متن ستونی زیر عکس اول -->
+                <div
+                  class="position-absolute top-0 start-50 translate-middle-x w-100 pt-4 text-center d-flex flex-column align-items-center"
+                  style="z-index: 10"
+                >
+                  <h2 class="fw-bold fs-5 mb-3 text-dark">
+                    الجودة في
+                    <span class="text-primary-green">أدوات المطبخ</span>
+                  </h2>
+                  <a
+                    href="kitchen-products.html"
+                    class="btn btn-category btn-sm px-4 py-2 rounded-pill shadow-sm"
+                  >
+                    عرض المنتجات
+                    <i class="bi bi-arrow-down-short align-middle ms-1"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!-- اسلاید دوم (تجهیزات بایگانی) -->
+              <div class="carousel-item">
+                <!-- توجه: عکس عمودی مربوط به بایگانی را اینجا جایگزین کنید -->
+                <div
+                  style="
+                    background: url('../images/hero-baygan-mobile.webp')
+                      center/cover no-repeat;
+                    height: 45vh;
+                    border-bottom-left-radius: 24px;
+                    border-bottom-right-radius: 24px;
+                  "
+                  class="shadow-sm w-100"
+                ></div>
+
+                <!-- متن ستونی زیر عکس دوم -->
+                <div
+                  class="position-absolute top-0 start-50 translate-middle-x w-100 pt-4 text-center d-flex flex-column align-items-center"
+                  style="z-index: 10"
+                >
+                  <h2 class="fw-bold fs-5 mb-3 text-dark">
+                    الابتكار في
+                    <span class="text-primary-green">أرشفة الوثائق</span>
+                  </h2>
+                  <a
+                    href="archive-products.html"
+                    class="btn btn-category btn-sm px-4 py-2 rounded-pill shadow-sm"
+                  >
+                    عرض المنتجات
+                    <i class="bi bi-arrow-down-short align-middle ms-1"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- نسخه دسکتاپ (فقط در لپ‌تاپ و تبلت نمایش داده می‌شود) -->
+        <div class="d-none d-md-block">
+          <div
+            id="heroCarousel"
+            class="carousel slide carousel-fade"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="الشريحة 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#heroCarousel"
+                data-bs-slide-to="1"
+                aria-label="الشريحة 2"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div
+                class="carousel-item active"
+                style="
+                  background: url('../images/hero-kitchen-desktop.webp')
+                    center/cover no-repeat;
+                "
+              >
+                <div class="container h-100 d-flex align-items-center">
+                  <div class="carousel-caption">
+                    <h2 class="fw-bold fs-3 mb-2">
+                      <span class="text-primary-green">الجودة</span> في التفاصيل،
+                      والجمال في الأداء
+                    </h2>
+                    <p class="text-muted my-3 small">
+                      أدوات مطبخ ممتازة وأواني طهي عصرية.
+                    </p>
+                    <a
+                      href="kitchen-products.html"
+                      class="btn btn-category btn-sm mt-1"
+                      >عرض المنتجات
+                      <i class="bi bi-arrow-left-short align-middle"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="carousel-item"
+                style="
+                  background: url('../images/hero-baygan-desktop.webp') center/cover
+                    no-repeat;
+                "
+              >
+                <div class="container h-100 d-flex align-items-center">
+                  <div class="carousel-caption">
+                    <h2 class="fw-bold fs-3 mb-2">
+                      ابتكار في المساحة و
+                      <span class="text-primary-green">أرشفة الوثائق</span>
+                    </h2>
+                    <p class="text-muted my-3 small">
+                      تنظيم أمثل لبيئة العمل بخزائن وأنظمة رفوف متحركة ذكية.
+                    </p>
+                    <a
+                      href="archive-products.html"
+                      class="btn btn-category btn-sm mt-1"
+                      >عرض المنتجات
+                      <i class="bi bi-arrow-left-short align-middle"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">السابق</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#heroCarousel"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">التالي</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Categories Section -->
+      <section id="products" class="py-4">
+        <div class="container py-3">
+          <!-- اضافه شدن justify-content-center برای تراز وسط در تبلت -->
+          <div class="row g-4 justify-content-center">
+            <!-- Kitchen Products Card -->
+            <!-- تغییر کلاس به col-12 col-md-6 col-lg-4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="category-card p-4 h-100">
+                <div class="row align-items-center h-100">
+                  <div class="col-5">
+                    <div class="card-img-wrapper rounded-3 overflow-hidden">
+                      <img
+                        src="../images/products-ketchen.webp"
+                        alt="أدوات المطبخ"
+                        class="img-fluid w-100"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-7 p-3">
+                    <h3 class="h5 fw-bold mb-2">أدوات المطبخ</h3>
+                    <!-- تغییر h4 به h5 برای جا شدن بهتر در فضای کوچکتر -->
+                    <p class="text-muted small mb-4">تشكيلة من تجهيزات المطبخ</p>
+                    <a
+                      href="kitchen-products.html"
+                      class="btn btn-category py-2 px-3 fs-7"
+                    >
+                      عرض
+                      <i class="bi bi-chevron-left small ms-1"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Archiving Systems Card -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="category-card p-4 h-100">
+                <div class="row align-items-center h-100">
+                  <div class="col-5">
+                    <div class="card-img-wrapper rounded-3 overflow-hidden">
+                      <img
+                        src="../images/products-baygan2.webp"
+                        alt="معدات الأرشفة"
+                        class="img-fluid w-100"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-7 p-3">
+                    <h3 class="h5 fw-bold mb-2">معدات الأرشفة</h3>
+                    <p class="text-muted small mb-4">إدارة الوثائق المكتبية</p>
+                    <a
+                      href="archive-products.html"
+                      class="btn btn-category py-2 px-3 fs-7"
+                    >
+                      عرض
+                      <i class="bi bi-chevron-left small ms-1"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- کارت سوم (اضافه شده) -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <div class="category-card p-4 h-100">
+                <div class="row align-items-center h-100">
+                  <div class="col-5">
+                    <div class="card-img-wrapper rounded-3 overflow-hidden">
+                      <img
+                        src="../images/ghoti.png"
+                        alt="العلب"
+                        class="img-fluid w-100"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-7 p-3">
+                    <h3 class="h5 fw-bold mb-2">العلب</h3>
+                    <p class="text-muted small mb-4">طلبات الإنتاج بالجملة</p>
+                    <a href="#" class="btn btn-category py-2 px-3 fs-7">
+                      عرض
+                      <i class="bi bi-chevron-left small ms-1"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Us Section -->
+      <section class="bg-cream-section py-4">
+        <div class="container py-3 text-center">
+          <h2 class="fw-bold mb-2">لماذا نحن؟</h2>
+          <div
+            class="mx-auto bg-primary-green mb-5"
+            style="width: 50px; height: 3px"
+          ></div>
+
+          <div class="row g-4">
+            <div class="col-6 col-md-3">
+              <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h4 class="h6 fw-bold mb-2">المتانة وطول العمر</h4>
+                <p class="text-muted small mb-0 d-none d-sm-block">
+                  منتجات تدوم طويلاً بأداء موثوق.
+                </p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                  <i class="bi bi-box-seam"></i>
+                </div>
+                <h4 class="h6 fw-bold mb-2">تنوع المنتجات</h4>
+                <p class="text-muted small mb-0 d-none d-sm-block">
+                  تلبية كاملة للاحتياجات المنزلية والمكتبية والصناعية.
+                </p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                  <i class="bi bi-headset"></i>
+                </div>
+                <h4 class="h6 fw-bold mb-2">الدعم والخدمات</h4>
+                <p class="text-muted small mb-0 d-none d-sm-block">
+                  استجابة سريعة واستشارات متخصصة وخدمة موثوقة بعد البيع.
+                </p>
+              </div>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-box">
+                <div class="feature-icon-wrapper">
+                  <i class="bi bi-award"></i>
+                </div>
+                <h4 class="h6 fw-bold mb-2">جودة عالية</h4>
+                <p class="text-muted small mb-0 d-none d-sm-block">
+                  أفضل المواد الخام وأحدث التقنيات العالمية.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Brands Section -->
+      <section class="py-4 bg-light">
+        <div class="container py-3 text-center">
+          <h2 class="fw-bold mb-2">علاماتنا التجارية</h2>
+          <div
+            class="mx-auto bg-primary-green mb-5"
+            style="width: 50px; height: 3px"
+          ></div>
+
+          <div class="row g-4 justify-content-center">
+            <!-- برند VICINO -->
+            <div class="col-6 col-md-3">
+              <div class="brand-card">
+                <div class="brand-logo-wrapper">
+                  <img
+                    src="../images/VICINO.webp"
+                    alt="علامة VICINO"
+                    class="brand-logo-img"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- برند TSO -->
+            <div class="col-6 col-md-3">
+              <div class="brand-card">
+                <div class="brand-logo-wrapper">
+                  <img
+                    src="../images/ETSO.webp"
+                    alt="علامة ETSO"
+                    class="brand-logo-img"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- برند KASUMI -->
+            <div class="col-6 col-md-3">
+              <div class="brand-card">
+                <div class="brand-logo-wrapper">
+                  <img
+                    src="../images/kasumi.webp"
+                    alt="علامة KASUMI"
+                    class="brand-logo-img"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="bg-cream-section py-4">
+        <div class="container py-3">
+          <div class="row g-4 align-items-center">
+            <div class="col-md-7">
+              <h2 class="fw-bold mb-3">عن الشركة</h2>
+              <div
+                class="bg-primary-green mb-4"
+                style="width: 50px; height: 3px"
+              ></div>
+              <p class="text-muted lh-lg">
+                <strong>صنعت بايكان آريا</strong> شركة منتجة لتجهيزات المطبخ وأنظمة الأرشفة، تعتمد على المعرفة الفنية والمواد الخام الجيدة والخبرة لصنع منتجات متينة وعملية تلبي احتياجات العملاء.
+              </p>
+
+              <p class="text-muted lh-lg">
+                وبتركيزها على الجودة والابتكار وخدمة ما بعد البيع، تقدم حلولاً موثوقة للمؤسسات والشركات والمطابخ العصرية.
+              </p>
+              <a href="about.html" class="btn btn-category mt-3"
+                >المزيد من المعلومات <i class="bi bi-plus-lg small ms-1"></i
+              ></a>
+            </div>
+            <div class="col-md-5">
+              <img
+                src="../images/greenpot.webp"
+                alt="منتجات شركة صنعت بايكان آريا"
+                class="img-fluid rounded-4 shadow-sm"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Global Footer -->
+    <footer class="pt-4 pb-3 mt-5">
+      <div class="container">
+        <div class="row g-4" dir="rtl">
+          <!-- ستون اول (راست): لوگو و شبکه‌های اجتماعی -->
+          <!-- در موبایل وسط‌چین و در دسکتاپ راست‌چین -->
+          <div class="col-12 col-md-6 col-lg-4 text-center text-md-start">
+            <div class="d-flex flex-column flex-md-row align-items-center mb-3">
+              <img
+                src="../images/logohigh.png"
+                alt="شعار صنعت بايكان آريا"
+                height="60"
+                class="ms-md-3 mb-2 mb-md-0"
+                style="filter: brightness(0) invert(1)"
+              />
+              <div>
+                <h4 class="h5 fw-bold mb-1 text-white">صنعت بايكان آريا</h4>
+                <p class="small text-white-50 mb-0" style="font-size: 0.85rem">
+                  منتج أدوات المطبخ<br />ومعدات الأرشفة
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="d-flex gap-3 justify-content-center justify-content-md-start"
+            >
+              <!-- این دیو خالی فقط در دسکتاپ دیده می‌شود تا آیکون‌ها را دقیقاً زیر متن هل دهد -->
+              <div class="d-none d-md-block" style="width: 75px"></div>
+              <a href="#" class="footer-social-link">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a href="#" class="footer-social-link">
+                <i class="bi bi-telegram"></i>
+              </a>
+              <a href="#" class="footer-social-link">
+                <i class="bi bi-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- ستون دوم: کارخانه و دفتر مرکزی -->
+          <!-- راست‌چین استاندارد برای حفظ نظم عمودی آیکون‌ها در موبایل -->
+          <div class="col-12 col-md-6 col-lg-4 text-start">
+            <h4 class="h6 fw-bold mb-3 text-white">المصنع والمكتب الرئيسي</h4>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2 d-flex align-items-start text-white">
+                <i class="bi bi-geo-alt fs-5 ms-2 mt-1"></i>
+                <span class="small" style="font-size: 0.75rem"
+                  >إيران، طهران، طريق خاوران، مقابل فرون آباد، بجوار الميزان الألماني، شارع الإمام الحسين (ع)، بعد الزقاق المسدود الثاني، رقم 39</span>
+              </li>
+              <li class="mb-2 d-flex align-items-center text-white">
+                <i class="bi bi-telephone fs-5 ms-2"></i>
+                <span dir="ltr" class="small">+98 21 36849166</span>
+              </li>
+              <li class="mb-2 d-flex align-items-center text-white">
+                <i class="bi bi-printer fs-5 ms-2"></i>
+                <span dir="ltr" class="small">+98 21 36849257</span>
+              </li>
+              <li class="mb-2 d-flex align-items-center text-white">
+                <i class="bi bi-phone fs-5 ms-2"></i>
+                <span dir="ltr" class="small"
+                  >+98 912 317 1607 | +98 912 306 0030</span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- ستون سوم: محصولات -->
+          <!-- استفاده از col-6 برای اختصاص ۵۰٪ عرض در موبایل (کنار ستون بعدی قرار می‌گیرد) -->
+          <div class="col-6 col-md-6 col-lg-2 text-start">
+            <h4 class="h6 fw-bold mb-3 text-white">المنتجات</h4>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2">
+                <a href="pot-all.html" class="small text-white text-decoration-none"
+                  >طقم القدور</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="metal-all.html" class="small text-white text-decoration-none"
+                  >طقم بأغطية معدنية</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="wood-all.html" class="small text-white text-decoration-none"
+                  >طقم بأغطية خشبية</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- ستون چهارم (چپ): دسترسی سریع -->
+          <!-- استفاده از col-6 برای اختصاص ۵۰٪ عرض در موبایل -->
+          <div class="col-6 col-md-6 col-lg-2 text-start">
+            <h4 class="h6 fw-bold mb-3 text-white">روابط سريعة</h4>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2">
+                <a
+                  href="index.html"
+                  class="small text-white text-decoration-none"
+                  >الرئيسية</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="kitchen-products.html"
+                  class="small text-white text-decoration-none"
+                  >أدوات المطبخ</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="archive-products.html"
+                  class="small text-white text-decoration-none"
+                  >معدات الأرشفة</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="about.html"
+                  class="small text-white text-decoration-none"
+                  >من نحن</a
+                >
+              </li>
+              <li class="mb-2">
+                <a
+                  href="contact.html"
+                  class="small text-white text-decoration-none"
+                  >اتصل بنا</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <hr class="my-3 border-white opacity-25" />
+
+        <!-- کپی‌رایت -->
+        <div
+          class="text-center text-white-50 small pb-2"
+          dir="ltr"
+          style="font-size: 0.8rem"
+        >
+          © 2026 Sanat Baygan Aria. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const navbarCollapse = document.getElementById("navbarNav");
+        const kitchenSubmenu = document.getElementById("kitchenSubmenuMobile");
+
+        if (navbarCollapse && typeof bootstrap !== "undefined") {
+          const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+            toggle: false,
+          });
+
+          // نمونه‌ی Collapse مربوط به زیرمنوی موبایل (اگر در صفحه وجود داشته باشد)
+          const bsSubmenuCollapse = kitchenSubmenu
+            ? new bootstrap.Collapse(kitchenSubmenu, { toggle: false })
+            : null;
+
+          // ۱) کلیک روی هر لینک واقعی داخل منو → کل منوی همبرگری بسته شود
+          document.querySelectorAll(".navbar-nav a").forEach((link) => {
+            link.addEventListener("click", () => {
+              if (navbarCollapse.classList.contains("show")) {
+                bsCollapse.hide();
+              }
+            });
+          });
+
+          // ۲) نقطه‌ی اصلیِ رفع باگ:
+          // رویداد "hidden.bs.collapse" وقتی فایر می‌شه که انیمیشنِ بسته‌شدنِ
+          // منوی اصلی تمام شده. همون لحظه، اگر زیرمنو باز مونده بود، مجبورش می‌کنیم ببندد.
+          // بدون این خط، زیرمنو حالت "show" رو مستقل نگه می‌داره و دفعه‌ی بعد که
+          // کاربر منو رو باز می‌کنه، زیرمنو از قبل باز به نظر می‌رسه.
+          navbarCollapse.addEventListener("hidden.bs.collapse", () => {
+            if (
+              bsSubmenuCollapse &&
+              kitchenSubmenu.classList.contains("show")
+            ) {
+              bsSubmenuCollapse.hide();
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
